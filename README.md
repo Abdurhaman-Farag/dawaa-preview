@@ -1,2 +1,1 @@
-# dawaa-preview
-Preview build of the DAWAA pharmacy store (storefront and admin)
+Preview build of the DAWAA store. Storefront: index.html. Admin: admin.html.
