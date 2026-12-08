@@ -27,7 +27,8 @@
   };
   var path = (location.pathname || '/').replace(/\/+$/, '') || '/';
   var base = path.slice(0, path.lastIndexOf('/') + 1) || '/';
-  var target = base + (ROUTES[path] || '#/');
+  var key = path.replace(/^\/[^\/]+/, '') || path; /* strip a repo subpath like /dawaa-preview */
+  var target = base + (ROUTES[path] || ROUTES[key] || '#/');
   var tried = 0;
   try { tried = Number(sessionStorage.getItem('dawaaDeepLink') || 0); } catch (e) {}
   if (tried < 2) {
