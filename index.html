@@ -551,6 +551,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
 /* المحافظ الإلكترونية + مراجعة الروشتة + روابط الفوتر */
 .wallet-box{margin-top:14px;padding:12px 14px;border:1px dashed #bcd4ea;border-radius:12px;background:var(--tint-50)}
 .wallet-note{margin:0 0 10px;font-size:13px;color:#33506e;line-height:1.85}
+.wallet-pick-label{margin:0 0 7px;font-size:13px;color:var(--muted)}
+.ip-picks{display:grid;gap:8px;margin:0 0 12px}
+.ip-pick{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;cursor:pointer;background:var(--white);transition:.18s}
+.ip-pick:hover{border-color:var(--brand-400)}
+.ip-pick input{margin:0;accent-color:var(--brand-700)}
+.ip-pick b{flex:1;font-size:14px;color:var(--ink)}
+.ip-pick span{font-size:14.5px;font-weight:700;color:var(--brand-700);letter-spacing:.4px}
+.ip-pick.is-on{border-color:var(--brand-700);background:var(--tint-100);box-shadow:0 0 0 3px rgba(19,86,159,.10)}
 .rx-row{padding:12px 0;border-bottom:1px dashed var(--line)}
 .rx-row:last-child{border-bottom:0}
 .rx-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:13px}
@@ -660,7 +668,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 .rx-file:hover .rx-thumb{border-color:var(--brand-400)}
 
 </style>
-<script>window.__DAWAA__ = {"products": [{"id": 1, "name": "غسول لطيف للبشرة", "price": 18500, "unit": "250 مل"}, {"id": 2, "name": "كريم ترطيب يومي", "price": 11000, "unit": "100 مل"}, {"id": 3, "name": "جل مطهر لليدين", "price": 4500, "unit": "60 مل"}, {"id": 4, "name": "فيتامين C 1000 مجم", "price": 24000, "unit": "30 قرص"}, {"id": 5, "name": "فيتامين د 50000 وحدة", "price": 9500, "unit": "8 كبسولات"}, {"id": 6, "name": "أوميجا 3", "price": 27500, "unit": "60 كبسولة"}, {"id": 7, "name": "مكمل حديد", "price": 12000, "unit": "20 قرص"}, {"id": 8, "name": "حقيبة إسعافات أولية", "price": 16000, "unit": "حقيبة"}, {"id": 9, "name": "شاش طبي معقم", "price": 3500, "unit": "10 قطع"}, {"id": 10, "name": "ميزان حرارة رقمي", "price": 22000, "unit": "جهاز"}, {"id": 11, "name": "كمامات طبية (50 قطعة)", "price": 6000, "unit": "علبة"}, {"id": 12, "name": "حفاضات أطفال مقاس 3", "price": 19500, "unit": "40 حفاضة"}, {"id": 13, "name": "لبن أطفال مرحلة 2", "price": 32000, "unit": "400 جم"}, {"id": 14, "name": "شامبو للعناية بالشعر", "price": 13500, "unit": "400 مل"}, {"id": 15, "name": "واقي شمس SPF 50", "price": 29000, "unit": "50 مل"}, {"id": 16, "name": "كريم مرطب لليدين", "price": 7000, "unit": "75 مل"}], "cats": [{"slug": "personal-care", "name": "العناية الشخصية"}, {"slug": "vitamins", "name": "الفيتامينات"}, {"slug": "first-aid", "name": "الإسعافات الأولية"}, {"slug": "mother-baby", "name": "الأم والطفل"}, {"slug": "skin-hair", "name": "البشرة والشعر"}, {"slug": "offers", "name": "العروض"}], "phone": "01080505082", "settings": {"whatsapp_number": "01080505082", "vodafone_cash_number": "01080505082", "instapay_handle": "dawaa@instapay", "support_phone": "01080505082", "return_days": "3", "delivery_fee_piastres": "2500", "facebook_url": "https://www.facebook.com/DawaaPh/?locale=ar_AR"}};</script>
+<script>window.__DAWAA__ = {"products": [{"id": 1, "name": "غسول لطيف للبشرة", "price": 18500, "unit": "250 مل"}, {"id": 2, "name": "كريم ترطيب يومي", "price": 11000, "unit": "100 مل"}, {"id": 3, "name": "جل مطهر لليدين", "price": 4500, "unit": "60 مل"}, {"id": 4, "name": "فيتامين C 1000 مجم", "price": 24000, "unit": "30 قرص"}, {"id": 5, "name": "فيتامين د 50000 وحدة", "price": 9500, "unit": "8 كبسولات"}, {"id": 6, "name": "أوميجا 3", "price": 27500, "unit": "60 كبسولة"}, {"id": 7, "name": "مكمل حديد", "price": 12000, "unit": "20 قرص"}, {"id": 8, "name": "حقيبة إسعافات أولية", "price": 16000, "unit": "حقيبة"}, {"id": 9, "name": "شاش طبي معقم", "price": 3500, "unit": "10 قطع"}, {"id": 10, "name": "ميزان حرارة رقمي", "price": 22000, "unit": "جهاز"}, {"id": 11, "name": "كمامات طبية (50 قطعة)", "price": 6000, "unit": "علبة"}, {"id": 12, "name": "حفاضات أطفال مقاس 3", "price": 19500, "unit": "40 حفاضة"}, {"id": 13, "name": "لبن أطفال مرحلة 2", "price": 32000, "unit": "400 جم"}, {"id": 14, "name": "شامبو للعناية بالشعر", "price": 13500, "unit": "400 مل"}, {"id": 15, "name": "واقي شمس SPF 50", "price": 29000, "unit": "50 مل"}, {"id": 16, "name": "كريم مرطب لليدين", "price": 7000, "unit": "75 مل"}], "cats": [{"slug": "personal-care", "name": "العناية الشخصية"}, {"slug": "vitamins", "name": "الفيتامينات"}, {"slug": "first-aid", "name": "الإسعافات الأولية"}, {"slug": "mother-baby", "name": "الأم والطفل"}, {"slug": "skin-hair", "name": "البشرة والشعر"}, {"slug": "offers", "name": "العروض"}], "phone": "01080505082", "settings": {"whatsapp_number": "01080505082", "vodafone_cash_number": "01080505082", "support_phone": "01080505082", "return_days": "3", "delivery_fee_piastres": "2500", "facebook_url": "https://www.facebook.com/DawaaPh/?locale=ar_AR"}};</script>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -794,7 +802,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -815,7 +823,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>300.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="4">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -836,7 +844,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>231.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="1">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -857,7 +865,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>364.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="13">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -886,7 +894,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>169.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="14">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -907,7 +915,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>364.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="13">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -928,7 +936,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>217.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="12">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -965,7 +973,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -986,7 +994,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1007,7 +1015,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1028,7 +1036,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="502d9387e339dad20abfe3fea2a068026412701d9ca09611">
+             <input type="hidden" name="_csrf" value="4c4ed64ddd26c13e214810024648095bb885b8145f0e8647">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1128,7 +1136,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>169.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="14">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1149,7 +1157,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>364.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="13">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1170,7 +1178,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>217.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="12">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1207,7 +1215,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1228,7 +1236,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1249,7 +1257,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1270,7 +1278,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1291,7 +1299,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>60.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="3">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1312,7 +1320,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>129.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="2">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1333,7 +1341,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>93.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="16">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1354,7 +1362,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="15">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1375,7 +1383,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>80.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b54f22fa34f6d0a2325c27811a896dd63628788480815cd9">
+             <input type="hidden" name="_csrf" value="09db074137251ee852cdc4af88c3e0c04c3fd620d3874992">
              <input type="hidden" name="product_id" value="11">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1396,7 +1404,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>146.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b54f22fa34f6d0a2325c27811a896dd63628788480815cd9">
+             <input type="hidden" name="_csrf" value="09db074137251ee852cdc4af88c3e0c04c3fd620d3874992">
              <input type="hidden" name="product_id" value="7">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1417,7 +1425,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>300.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b54f22fa34f6d0a2325c27811a896dd63628788480815cd9">
+             <input type="hidden" name="_csrf" value="09db074137251ee852cdc4af88c3e0c04c3fd620d3874992">
              <input type="hidden" name="product_id" value="4">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1438,7 +1446,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>231.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b54f22fa34f6d0a2325c27811a896dd63628788480815cd9">
+             <input type="hidden" name="_csrf" value="09db074137251ee852cdc4af88c3e0c04c3fd620d3874992">
              <input type="hidden" name="product_id" value="1">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1457,7 +1465,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>169.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="14">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1478,7 +1486,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>364.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="13">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1499,7 +1507,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>217.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="12">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1536,7 +1544,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1557,7 +1565,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1578,7 +1586,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1599,7 +1607,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1620,7 +1628,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>60.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="3">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1641,7 +1649,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>129.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="2">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1662,7 +1670,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>93.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="16">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1683,7 +1691,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="4cc83a0d33b7ac9e48857d92acfb6040c56c8c5eee94de29">
+             <input type="hidden" name="_csrf" value="55286d80997cd4ed130960db9a9d6d11234a43bf1fafa594">
              <input type="hidden" name="product_id" value="15">
              <input type="hidden" name="return" value="/search">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1785,7 +1793,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <div class="card" style="margin-bottom:16px">
       <h2>بيانات الروشتة</h2>
       <form method="post" action="#" data-rx enctype="multipart/form-data">
-        <input type="hidden" name="_csrf" value="c0efcc4dcf2b0494bfeba6d2dd5eb37b0e04ba387e063c25">
+        <input type="hidden" name="_csrf" value="85cbf091fc6b2a1213efedeaeb0dd521f308c504ea2f11d3">
         <div class="form-grid">
           <div class="field"><label for="customer_name">الاسم</label><input id="customer_name" name="customer_name" value="" maxlength="80" autocomplete="name"></div>
           <div class="field"><label for="rx_phone">الهاتف</label><input id="rx_phone" name="phone" value="" inputmode="tel" pattern="01[0125][0-9]{8}" placeholder="01xxxxxxxxx" autocomplete="tel"></div>
@@ -1834,7 +1842,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%BA%D8%B3%D9%88%D9%84%20%D9%84%D8%B7%D9%8A%D9%81%20%D9%84%D9%84%D8%A8%D8%B4%D8%B1%D8%A9" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="97f552f3c6504ee68e222e19ab11d1f1631e2594dc0ff4e3">
+            <input type="hidden" name="_csrf" value="b3a65b1b5bad64ec0589a5d0184481f020128ac250d8cb2f">
             <input type="hidden" name="product_id" value="1">
             <input type="hidden" name="return" value="/p/1">
             <div class="qty">
@@ -1866,7 +1874,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>60.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="97f552f3c6504ee68e222e19ab11d1f1631e2594dc0ff4e3">
+             <input type="hidden" name="_csrf" value="b3a65b1b5bad64ec0589a5d0184481f020128ac250d8cb2f">
              <input type="hidden" name="product_id" value="3">
              <input type="hidden" name="return" value="/p/1">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1887,7 +1895,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>129.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="97f552f3c6504ee68e222e19ab11d1f1631e2594dc0ff4e3">
+             <input type="hidden" name="_csrf" value="b3a65b1b5bad64ec0589a5d0184481f020128ac250d8cb2f">
              <input type="hidden" name="product_id" value="2">
              <input type="hidden" name="return" value="/p/1">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1930,7 +1938,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%B1%D9%8A%D9%85%20%D8%AA%D8%B1%D8%B7%D9%8A%D8%A8%20%D9%8A%D9%88%D9%85%D9%8A" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="817f9166c8046daf4f25efeb8f4c7a2fa8dd1dae0c5e34b5">
+            <input type="hidden" name="_csrf" value="6b50daf24a9b5e8ea393893804e81e84f0d61f334f146be5">
             <input type="hidden" name="product_id" value="2">
             <input type="hidden" name="return" value="/p/2">
             <div class="qty">
@@ -1962,7 +1970,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>60.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="817f9166c8046daf4f25efeb8f4c7a2fa8dd1dae0c5e34b5">
+             <input type="hidden" name="_csrf" value="6b50daf24a9b5e8ea393893804e81e84f0d61f334f146be5">
              <input type="hidden" name="product_id" value="3">
              <input type="hidden" name="return" value="/p/2">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -1983,7 +1991,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>231.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="817f9166c8046daf4f25efeb8f4c7a2fa8dd1dae0c5e34b5">
+             <input type="hidden" name="_csrf" value="6b50daf24a9b5e8ea393893804e81e84f0d61f334f146be5">
              <input type="hidden" name="product_id" value="1">
              <input type="hidden" name="return" value="/p/2">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2026,7 +2034,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AC%D9%84%20%D9%85%D8%B7%D9%87%D8%B1%20%D9%84%D9%84%D9%8A%D8%AF%D9%8A%D9%86" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="e2864fd39e277bffdd7603c4506af70e4f23fbf47ca3da9c">
+            <input type="hidden" name="_csrf" value="367391c81dbff5fde51fb313bbe177e5f06049554551fe92">
             <input type="hidden" name="product_id" value="3">
             <input type="hidden" name="return" value="/p/3">
             <div class="qty">
@@ -2058,7 +2066,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>129.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="e2864fd39e277bffdd7603c4506af70e4f23fbf47ca3da9c">
+             <input type="hidden" name="_csrf" value="367391c81dbff5fde51fb313bbe177e5f06049554551fe92">
              <input type="hidden" name="product_id" value="2">
              <input type="hidden" name="return" value="/p/3">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2079,7 +2087,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>231.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="e2864fd39e277bffdd7603c4506af70e4f23fbf47ca3da9c">
+             <input type="hidden" name="_csrf" value="367391c81dbff5fde51fb313bbe177e5f06049554551fe92">
              <input type="hidden" name="product_id" value="1">
              <input type="hidden" name="return" value="/p/3">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2122,7 +2130,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20C%201000%20%D9%85%D8%AC%D9%85" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="a72b017cfe6389e95605e91fdc68c870120296848c279119">
+            <input type="hidden" name="_csrf" value="f7a2a76b6f44d91a3d97ffb1a0ab9b893eb0d759674f5d89">
             <input type="hidden" name="product_id" value="4">
             <input type="hidden" name="return" value="/p/4">
             <div class="qty">
@@ -2154,7 +2162,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>146.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a72b017cfe6389e95605e91fdc68c870120296848c279119">
+             <input type="hidden" name="_csrf" value="f7a2a76b6f44d91a3d97ffb1a0ab9b893eb0d759674f5d89">
              <input type="hidden" name="product_id" value="7">
              <input type="hidden" name="return" value="/p/4">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2175,7 +2183,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a72b017cfe6389e95605e91fdc68c870120296848c279119">
+             <input type="hidden" name="_csrf" value="f7a2a76b6f44d91a3d97ffb1a0ab9b893eb0d759674f5d89">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/p/4">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2196,7 +2204,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a72b017cfe6389e95605e91fdc68c870120296848c279119">
+             <input type="hidden" name="_csrf" value="f7a2a76b6f44d91a3d97ffb1a0ab9b893eb0d759674f5d89">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/p/4">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2239,7 +2247,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D8%AA%D8%A7%D9%85%D9%8A%D9%86%20%D8%AF%2050000%20%D9%88%D8%AD%D8%AF%D8%A9" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="34b899f15cd4632ef284858aa1d4bc29062abc976e27c9c5">
+            <input type="hidden" name="_csrf" value="ff20e4757c7d4c3eadbce24c1ee13f670b7e232370132a48">
             <input type="hidden" name="product_id" value="5">
             <input type="hidden" name="return" value="/p/5">
             <div class="qty">
@@ -2271,7 +2279,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>146.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="34b899f15cd4632ef284858aa1d4bc29062abc976e27c9c5">
+             <input type="hidden" name="_csrf" value="ff20e4757c7d4c3eadbce24c1ee13f670b7e232370132a48">
              <input type="hidden" name="product_id" value="7">
              <input type="hidden" name="return" value="/p/5">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2292,7 +2300,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="34b899f15cd4632ef284858aa1d4bc29062abc976e27c9c5">
+             <input type="hidden" name="_csrf" value="ff20e4757c7d4c3eadbce24c1ee13f670b7e232370132a48">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/p/5">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2313,7 +2321,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>300.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="34b899f15cd4632ef284858aa1d4bc29062abc976e27c9c5">
+             <input type="hidden" name="_csrf" value="ff20e4757c7d4c3eadbce24c1ee13f670b7e232370132a48">
              <input type="hidden" name="product_id" value="4">
              <input type="hidden" name="return" value="/p/5">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2356,7 +2364,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%88%D9%85%D9%8A%D8%AC%D8%A7%203" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="983f44c4dad1ecf9ae5fef69e3eb6c123483e70ae99cb288">
+            <input type="hidden" name="_csrf" value="03e2ae6ed25388272513a51388ac736cbb329378c21ad3fc">
             <input type="hidden" name="product_id" value="6">
             <input type="hidden" name="return" value="/p/6">
             <div class="qty">
@@ -2388,7 +2396,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>146.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="983f44c4dad1ecf9ae5fef69e3eb6c123483e70ae99cb288">
+             <input type="hidden" name="_csrf" value="03e2ae6ed25388272513a51388ac736cbb329378c21ad3fc">
              <input type="hidden" name="product_id" value="7">
              <input type="hidden" name="return" value="/p/6">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2409,7 +2417,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="983f44c4dad1ecf9ae5fef69e3eb6c123483e70ae99cb288">
+             <input type="hidden" name="_csrf" value="03e2ae6ed25388272513a51388ac736cbb329378c21ad3fc">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/p/6">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2430,7 +2438,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>300.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="983f44c4dad1ecf9ae5fef69e3eb6c123483e70ae99cb288">
+             <input type="hidden" name="_csrf" value="03e2ae6ed25388272513a51388ac736cbb329378c21ad3fc">
              <input type="hidden" name="product_id" value="4">
              <input type="hidden" name="return" value="/p/6">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2473,7 +2481,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%83%D9%85%D9%84%20%D8%AD%D8%AF%D9%8A%D8%AF" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="cc5da07fa2e99d478d505a717256582d2a53c9c0f22055e9">
+            <input type="hidden" name="_csrf" value="0aa7a3da74e80c7e5cc9cefbc747e2c2810f8f6073803961">
             <input type="hidden" name="product_id" value="7">
             <input type="hidden" name="return" value="/p/7">
             <div class="qty">
@@ -2505,7 +2513,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>353.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="cc5da07fa2e99d478d505a717256582d2a53c9c0f22055e9">
+             <input type="hidden" name="_csrf" value="0aa7a3da74e80c7e5cc9cefbc747e2c2810f8f6073803961">
              <input type="hidden" name="product_id" value="6">
              <input type="hidden" name="return" value="/p/7">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2526,7 +2534,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>106.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="cc5da07fa2e99d478d505a717256582d2a53c9c0f22055e9">
+             <input type="hidden" name="_csrf" value="0aa7a3da74e80c7e5cc9cefbc747e2c2810f8f6073803961">
              <input type="hidden" name="product_id" value="5">
              <input type="hidden" name="return" value="/p/7">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2547,7 +2555,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>300.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="cc5da07fa2e99d478d505a717256582d2a53c9c0f22055e9">
+             <input type="hidden" name="_csrf" value="0aa7a3da74e80c7e5cc9cefbc747e2c2810f8f6073803961">
              <input type="hidden" name="product_id" value="4">
              <input type="hidden" name="return" value="/p/7">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2590,7 +2598,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D9%82%D9%8A%D8%A8%D8%A9%20%D8%A5%D8%B3%D8%B9%D8%A7%D9%81%D8%A7%D8%AA%20%D8%A3%D9%88%D9%84%D9%8A%D8%A9" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="b51bc8feea1c481dd38b68b0ed0381ad12a04aff16942e2f">
+            <input type="hidden" name="_csrf" value="6b2cd78b02c4bbf15f6a226edad59458abd1dba75ccb14d2">
             <input type="hidden" name="product_id" value="8">
             <input type="hidden" name="return" value="/p/8">
             <div class="qty">
@@ -2622,7 +2630,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>80.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b51bc8feea1c481dd38b68b0ed0381ad12a04aff16942e2f">
+             <input type="hidden" name="_csrf" value="6b2cd78b02c4bbf15f6a226edad59458abd1dba75ccb14d2">
              <input type="hidden" name="product_id" value="11">
              <input type="hidden" name="return" value="/p/8">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2659,7 +2667,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b51bc8feea1c481dd38b68b0ed0381ad12a04aff16942e2f">
+             <input type="hidden" name="_csrf" value="6b2cd78b02c4bbf15f6a226edad59458abd1dba75ccb14d2">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/p/8">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2702,7 +2710,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%A7%D8%B4%20%D8%B7%D8%A8%D9%8A%20%D9%85%D8%B9%D9%82%D9%85" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="1a433c571191f39cb33e3c48dfe3483e3c06e9661542497e">
+            <input type="hidden" name="_csrf" value="fba1b38f2290d42809833dea680bb4e4520578f507f66aab">
             <input type="hidden" name="product_id" value="9">
             <input type="hidden" name="return" value="/p/9">
             <div class="qty">
@@ -2734,7 +2742,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>80.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="1a433c571191f39cb33e3c48dfe3483e3c06e9661542497e">
+             <input type="hidden" name="_csrf" value="fba1b38f2290d42809833dea680bb4e4520578f507f66aab">
              <input type="hidden" name="product_id" value="11">
              <input type="hidden" name="return" value="/p/9">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2771,7 +2779,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="1a433c571191f39cb33e3c48dfe3483e3c06e9661542497e">
+             <input type="hidden" name="_csrf" value="fba1b38f2290d42809833dea680bb4e4520578f507f66aab">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/p/9">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2835,7 +2843,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>80.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a5befc2e068da0ded99b27827ab44744d5ed6433cc66febf">
+             <input type="hidden" name="_csrf" value="9baed151746c03dc1b9b539c77990cb34e06d87d16c0c22e">
              <input type="hidden" name="product_id" value="11">
              <input type="hidden" name="return" value="/p/10">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2856,7 +2864,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a5befc2e068da0ded99b27827ab44744d5ed6433cc66febf">
+             <input type="hidden" name="_csrf" value="9baed151746c03dc1b9b539c77990cb34e06d87d16c0c22e">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/p/10">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2877,7 +2885,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a5befc2e068da0ded99b27827ab44744d5ed6433cc66febf">
+             <input type="hidden" name="_csrf" value="9baed151746c03dc1b9b539c77990cb34e06d87d16c0c22e">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/p/10">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2920,7 +2928,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%85%D8%A7%D9%85%D8%A7%D8%AA%20%D8%B7%D8%A8%D9%8A%D8%A9%20(50%20%D9%82%D8%B7%D8%B9%D8%A9)" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="b49fc1b1346de5eb74875bb9e4acdda7e07bf3f0ed24a873">
+            <input type="hidden" name="_csrf" value="143ed3e258d8b553c668982f5fc597c1cd4326f557766b72">
             <input type="hidden" name="product_id" value="11">
             <input type="hidden" name="return" value="/p/11">
             <div class="qty">
@@ -2968,7 +2976,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>50.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b49fc1b1346de5eb74875bb9e4acdda7e07bf3f0ed24a873">
+             <input type="hidden" name="_csrf" value="143ed3e258d8b553c668982f5fc597c1cd4326f557766b72">
              <input type="hidden" name="product_id" value="9">
              <input type="hidden" name="return" value="/p/11">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -2989,7 +2997,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>182.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="b49fc1b1346de5eb74875bb9e4acdda7e07bf3f0ed24a873">
+             <input type="hidden" name="_csrf" value="143ed3e258d8b553c668982f5fc597c1cd4326f557766b72">
              <input type="hidden" name="product_id" value="8">
              <input type="hidden" name="return" value="/p/11">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3032,7 +3040,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D9%81%D8%A7%D8%B6%D8%A7%D8%AA%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%D9%85%D9%82%D8%A7%D8%B3%203" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="36fc7b2f3ffc327c149e250f77044d697f9e7526bafe334e">
+            <input type="hidden" name="_csrf" value="635462f5e1865357f7e73008d3e60a6a88971d9b41426041">
             <input type="hidden" name="product_id" value="12">
             <input type="hidden" name="return" value="/p/12">
             <div class="qty">
@@ -3064,7 +3072,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>364.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="36fc7b2f3ffc327c149e250f77044d697f9e7526bafe334e">
+             <input type="hidden" name="_csrf" value="635462f5e1865357f7e73008d3e60a6a88971d9b41426041">
              <input type="hidden" name="product_id" value="13">
              <input type="hidden" name="return" value="/p/12">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3107,7 +3115,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%84%D8%A8%D9%86%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%202" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="dc900b8141aab9385d809abffb47d1df8f84bab1cb09b647">
+            <input type="hidden" name="_csrf" value="c91113ac2d74bf0ff19afde97efb3475fb80063bd9505f70">
             <input type="hidden" name="product_id" value="13">
             <input type="hidden" name="return" value="/p/13">
             <div class="qty">
@@ -3139,7 +3147,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>217.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="dc900b8141aab9385d809abffb47d1df8f84bab1cb09b647">
+             <input type="hidden" name="_csrf" value="c91113ac2d74bf0ff19afde97efb3475fb80063bd9505f70">
              <input type="hidden" name="product_id" value="12">
              <input type="hidden" name="return" value="/p/13">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3182,7 +3190,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%A7%D9%85%D8%A8%D9%88%20%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B4%D8%B9%D8%B1" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="a24a8116bfcf6706d188cada74f1130be030d72b3295781d">
+            <input type="hidden" name="_csrf" value="ea327e25189b15cb1188ad8630e62e5f0c31fdb305cd11df">
             <input type="hidden" name="product_id" value="14">
             <input type="hidden" name="return" value="/p/14">
             <div class="qty">
@@ -3214,7 +3222,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>93.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a24a8116bfcf6706d188cada74f1130be030d72b3295781d">
+             <input type="hidden" name="_csrf" value="ea327e25189b15cb1188ad8630e62e5f0c31fdb305cd11df">
              <input type="hidden" name="product_id" value="16">
              <input type="hidden" name="return" value="/p/14">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3235,7 +3243,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="a24a8116bfcf6706d188cada74f1130be030d72b3295781d">
+             <input type="hidden" name="_csrf" value="ea327e25189b15cb1188ad8630e62e5f0c31fdb305cd11df">
              <input type="hidden" name="product_id" value="15">
              <input type="hidden" name="return" value="/p/14">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3278,7 +3286,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%A7%D9%82%D9%8A%20%D8%B4%D9%85%D8%B3%20SPF%2050" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="94639df7189aa68597ac4c575fdd321103502312ec556ce6">
+            <input type="hidden" name="_csrf" value="ca54720bd8951aaf8be393138e68c53d53895562caed93c6">
             <input type="hidden" name="product_id" value="15">
             <input type="hidden" name="return" value="/p/15">
             <div class="qty">
@@ -3310,7 +3318,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>93.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="94639df7189aa68597ac4c575fdd321103502312ec556ce6">
+             <input type="hidden" name="_csrf" value="ca54720bd8951aaf8be393138e68c53d53895562caed93c6">
              <input type="hidden" name="product_id" value="16">
              <input type="hidden" name="return" value="/p/15">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3331,7 +3339,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>169.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="94639df7189aa68597ac4c575fdd321103502312ec556ce6">
+             <input type="hidden" name="_csrf" value="ca54720bd8951aaf8be393138e68c53d53895562caed93c6">
              <input type="hidden" name="product_id" value="14">
              <input type="hidden" name="return" value="/p/15">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3374,7 +3382,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <a class="btn btn-ghost w100" style="margin-bottom:10px" href="https://wa.me/201080505082?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%B1%D9%8A%D9%85%20%D9%85%D8%B1%D8%B7%D8%A8%20%D9%84%D9%84%D9%8A%D8%AF%D9%8A%D9%86" target="_blank" rel="noopener"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.6a8.4 8.4 0 0 1-12.4 7.4L3.4 20.6l1.6-5A8.4 8.4 0 1 1 21 11.6Z"/><path d="M8.7 9.6c.3 2 2.2 3.9 4.2 4.2l1-1.1 1.7.9v1.5c-2 .4-5.2-1.6-6.3-3.8l-.6-1.7Z"/></svg> اسأل عن المنتج على واتساب</a>
           
           <form method="post" action="#" class="w100" data-add style="display:flex;gap:10px;flex-wrap:wrap">
-            <input type="hidden" name="_csrf" value="d7bdac700cc30c8d01e95929ee6a73b28268ee8cc3dec385">
+            <input type="hidden" name="_csrf" value="41d95f0fe0fdafa5144cee9fc985e7f6e712129b18f74341">
             <input type="hidden" name="product_id" value="16">
             <input type="hidden" name="return" value="/p/16">
             <div class="qty">
@@ -3406,7 +3414,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="d7bdac700cc30c8d01e95929ee6a73b28268ee8cc3dec385">
+             <input type="hidden" name="_csrf" value="41d95f0fe0fdafa5144cee9fc985e7f6e712129b18f74341">
              <input type="hidden" name="product_id" value="15">
              <input type="hidden" name="return" value="/p/16">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -3427,7 +3435,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <s>169.00 ج.م</s>
       </div>
       <form method="post" action="#" class="w100" data-add>
-             <input type="hidden" name="_csrf" value="d7bdac700cc30c8d01e95929ee6a73b28268ee8cc3dec385">
+             <input type="hidden" name="_csrf" value="41d95f0fe0fdafa5144cee9fc985e7f6e712129b18f74341">
              <input type="hidden" name="product_id" value="14">
              <input type="hidden" name="return" value="/p/16">
              <button class="btn btn-primary btn-sm w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> أضف للسلة</button>
@@ -4389,7 +4397,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <div class="page-head"><h1>إتمام الطلب</h1><p>اختر طريقة الاستلام والدفع، وسيتم تأكيد الطلب هاتفيًا.</p></div>
     
     <form method="post" action="#" data-checkout enctype="multipart/form-data" class="checkout" data-once>
-      <input type="hidden" name="_csrf" value="3a7e33e3ab9f174c74b079cff5d1c9526243fd68483852ae">
+      <input type="hidden" name="_csrf" value="6481083f6e7f18d8fc281ddb3710de8d6f785a042d91b2ec">
       <div>
         <div class="card" style="margin-bottom:14px">
           <h2>بيانات المستلم</h2>
@@ -4451,11 +4459,15 @@ html.js [data-reveal].in{opacity:1;transform:none}
               <span><b>الدفع نقدًا عند الاستلام</b><small>يُسدد المبلغ للمندوب أو في الفرع عند الاستلام.</small></span></label>
             <label><input type="radio" name="payment" value="vodafone_cash" >
               <span><b>فودافون كاش</b><small>تحويل على 01080505082 ثم إدخال رقم عملية التحويل.</small></span></label>
-            <label><input type="radio" name="payment" value="instapay" >
-              <span><b>إنستاباي</b><small>تحويل على dawaa@instapay ثم إدخال رقم عملية التحويل.</small></span></label>
+            <label data-pay-instapay><input type="radio" name="payment" value="instapay" >
+              <span><b>إنستاباي</b><small>حوّل على رقم أي فرع من الأرقام اللي تحت، واكتب رقم عملية التحويل.</small></span></label>
             
           </div>
           <div class="wallet-box" id="walletBox" hidden>
+            <div data-ip-only hidden>
+              <p class="wallet-pick-label">اختر الرقم اللي هتحوّل عليه:</p>
+              <div class="ip-picks" data-ip-picks><label class="ip-pick is-on"><input type="radio" name="instapay_target" value="1" data-num="01080505082" checked><b>فرع 6 أكتوبر</b><span dir="ltr">01080505082</span></label><label class="ip-pick"><input type="radio" name="instapay_target" value="2" data-num="01080505081" ><b>فرع المسلة</b><span dir="ltr">01080505081</span></label><label class="ip-pick"><input type="radio" name="instapay_target" value="3" data-num="01060505099" ><b>فرع دلة</b><span dir="ltr">01060505099</span></label></div>
+            </div>
             <p class="wallet-note">حوّل المبلغ على <b id="walletNumber">01080505082</b> ثم أدخل رقم عملية التحويل هنا، وسيتم تأكيد الاستلام من الصيدلية.</p>
             <div class="field">
               <label for="reference">رقم عملية التحويل</label>
@@ -4469,11 +4481,11 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <aside class="summary">
         <h3>ملخص الطلب</h3>
         <div class="order-items">
-          <div class="row"><span>غسول لطيف للبشرة × 2</span><span>370.00 ج.م</span></div><div class="row"><span>فيتامين C 1000 مجم × 1</span><span>240.00 ج.م</span></div><div class="row"><span>حفاضات أطفال مقاس 3 × 1</span><span>195.00 ج.م</span></div>
+          <div class="row"><span>أوميجا 3 × 1</span><span>275.00 ج.م</span></div>
         </div>
-        <div class="line" style="margin-top:8px"><span>الإجمالي الفرعي</span><span>805.00 ج.م</span></div>
+        <div class="line" style="margin-top:8px"><span>الإجمالي الفرعي</span><span>275.00 ج.م</span></div>
         <div class="line"><span>رسوم التوصيل</span><span id="feeLine">0.00 ج.م</span></div>
-        <div class="line total"><span>الإجمالي</span><span id="totalLine">805.00 ج.م</span></div>
+        <div class="line total"><span>الإجمالي</span><span id="totalLine">275.00 ج.م</span></div>
         <button class="btn btn-primary w100" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> تأكيد الطلب</button>
         <p class="note">بالضغط على تأكيد الطلب، بتوافق على إن الصيدلية تتصل بيك لتأكيد التفاصيل والتوفر.</p>
       </aside>
@@ -4482,7 +4494,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   <script>
     (function(){
       var fee = 2500;
-      var subtotal = 80500;
+      var subtotal = 27500;
       var addr = document.getElementById('address');
       function fmt(n){ return (n/100).toFixed(2) + ' ج.م'; }
       function sync(){
@@ -4494,19 +4506,62 @@ html.js [data-reveal].in{opacity:1;transform:none}
       document.querySelectorAll('input[name=fulfillment]').forEach(function(r){ r.addEventListener('change', sync); });
       sync();
 
-      var wallets = { vodafone_cash: "01080505082", instapay: "dawaa@instapay" };
+      var wallets = { vodafone_cash: "01080505082" };
+      var ipTargets = {"1":"01080505082","2":"01080505081","3":"01060505099"};
       var box = document.getElementById('walletBox');
       var ref = document.getElementById('reference');
       var num = document.getElementById('walletNumber');
+      var branchSel = document.getElementById('branch_id');
+      var ipOnly = document.querySelector('[data-ip-only]');
+      var ipInputs = Array.prototype.slice.call(document.querySelectorAll('[data-ip-picks] input[name=instapay_target]'));
+      var userPicked = false;
+
+      function checkedTarget(){
+        for (var i = 0; i < ipInputs.length; i++) if (ipInputs[i].checked) return ipInputs[i];
+        return null;
+      }
+      function targetNumber(){
+        var c = checkedTarget();
+        return c ? (ipTargets[c.value] || '') : '';
+      }
+      function markPicks(){
+        ipInputs.forEach(function(inp){
+          var lab = inp.closest('.ip-pick');
+          if (lab) lab.classList.toggle('is-on', !!inp.checked);
+        });
+      }
+      function walletTarget(m){
+        if (m === 'instapay') return targetNumber();
+        return wallets[m] || '';
+      }
+      function isWalletMethod(m){
+        if (m === 'instapay') return !!targetNumber();
+        return wallets[m] !== undefined && wallets[m] !== '';
+      }
       function syncPay(){
         var m = document.querySelector('input[name=payment]:checked');
-        var isWallet = m && wallets[m.value] !== undefined;
+        var isWallet = m && isWalletMethod(m.value);
+        var isIp = !!(m && m.value === 'instapay');
         box.hidden = !isWallet;
+        if (ipOnly) ipOnly.hidden = !isIp;
         if (ref) ref.required = !!isWallet;
-        if (num && isWallet) num.textContent = wallets[m.value] || '';
+        if (num && isWallet) num.textContent = walletTarget(m.value);
+      }
+      function syncBranch(){
+        // العميل لسه مختارش رقم بنفسه؟ نختار رقم الفرع اللي اختاره
+        if (!userPicked && branchSel) {
+          var match = ipInputs.filter(function(inp){ return inp.value === branchSel.value; })[0];
+          if (match) match.checked = true;
+        }
+        markPicks();
+        syncPay();
       }
       document.querySelectorAll('input[name=payment]').forEach(function(r){ r.addEventListener('change', syncPay); });
-      syncPay();
+      ipInputs.forEach(function(inp){
+        inp.addEventListener('change', function(){ userPicked = true; markPicks(); syncPay(); });
+      });
+      if (branchSel) branchSel.addEventListener('change', syncBranch);
+      syncBranch();
     })();
   </script>
 </div><div class="view" data-view="confirm" hidden>
@@ -4731,21 +4786,36 @@ html.js [data-reveal].in{opacity:1;transform:none}
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeDrawer(); });
 
   // ===== إتمام الطلب: اختيار طريقة الدفع =====
+  function ipPickNum(){
+    var c = document.querySelector('[data-view="checkout"] input[name="instapay_target"]:checked');
+    return c ? (c.getAttribute('data-num') || '') : '';
+  }
+  function markIpPicks(){
+    Array.prototype.forEach.call(document.querySelectorAll('[data-view="checkout"] .ip-pick'), function(l){
+      var i = l.querySelector('input[name="instapay_target"]');
+      l.classList.toggle('is-on', !!(i && i.checked));
+    });
+  }
   function syncWallet(){
     var box = document.getElementById('walletBox');
     if (!box) return;
+    markIpPicks();
     var checked = document.querySelector('[data-view="checkout"] input[name="payment"]:checked');
     var val = checked ? checked.value : 'cod';
     var isWallet = val === 'vodafone_cash' || val === 'instapay';
     box.hidden = !isWallet;
+    var ipOnly = document.querySelector('[data-view="checkout"] [data-ip-only]');
+    if (ipOnly) ipOnly.hidden = val !== 'instapay';
     var num = document.getElementById('walletNumber');
-    if (num) num.textContent = val === 'instapay' ? ((D.settings || {}).instapay_handle || '') : ((D.settings || {}).vodafone_cash_number || '');
+    if (num) num.textContent = val === 'instapay' ? ipPickNum() : ((D.settings || {}).vodafone_cash_number || '');
     var ref = document.getElementById('reference');
     if (ref) ref.required = isWallet;
   }
 
   document.addEventListener('change', function(e){
-    if (e.target && e.target.name === 'payment') syncWallet();
+    if (!e.target) return;
+    if (e.target.name === 'payment') syncWallet();
+    if (e.target.name === 'instapay_target') syncWallet();
   });
 
   document.addEventListener('submit', function(e){
