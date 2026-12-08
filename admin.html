@@ -548,6 +548,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
   .data-products .filters-bar input[type=number]{width:58px!important}
 }
 
+/* الأقسام على الموبايل: كارت لكل قسم بدل جدول أعرض من الشاشة */
+@media (max-width:620px){
+  table.data.data-cats{min-width:0;table-layout:auto;width:100%}
+  .data-cats thead{display:none}
+  .data-cats,.data-cats tbody,.data-cats tr,.data-cats td{display:block;width:auto}
+  .data-cats tr{padding:12px 13px;border-bottom:1px solid var(--line)}
+  .data-cats tr:last-child{border-bottom:0}
+  .data-cats td{border:0;padding:2px 0}
+  .data-cats td:first-child form.filters-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .data-cats td:first-child input[name=name],.data-cats td:first-child input[name=description]{width:100%!important}
+  .data-cats td[data-label]{font-size:12.5px;color:var(--muted);margin-top:3px}
+  .data-cats td[data-label]::before{content:attr(data-label) ": ";font-weight:700;color:var(--brand-800)}
+  .data-cats .cell-actions{margin-top:9px;flex-wrap:wrap}
+}
+
 /* المحافظ الإلكترونية + مراجعة الروشتة + روابط الفوتر */
 .wallet-box{margin-top:14px;padding:12px 14px;border:1px dashed #bcd4ea;border-radius:12px;background:var(--tint-50)}
 .wallet-note{margin:0 0 10px;font-size:13px;color:#33506e;line-height:1.85}
@@ -701,7 +716,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       
       <span class="who"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg> Ahmed Ramadan</span>
       <form method="post" action="#" data-form="logout" class="inline">
-        <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+        <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
         <button class="btn btn-ghost btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M15 8l4 4-4 4M9 12h10"/></svg> خروج</button>
       </form>
     </div>
@@ -719,7 +734,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <p class="muted" style="font-size:13.5px;margin-top:6px">لصاحب الصيدلية فقط.</p>
       
       <form method="post" action="#" data-form="login" style="margin-top:16px">
-        <input type="hidden" name="_csrf" value="47f22e12dff415bad5da6d8e8d5dc34def751a41ee33345c">
+        <input type="hidden" name="_csrf" value="5361bc6efa2a223eb0e6f4d11b23345cb844fd09bc64d2a2">
         <div class="field"><label for="identifier">اسم المستخدم</label>
           <input id="identifier" name="identifier" type="text" value=""
             autocapitalize="none" spellcheck="false"></div>
@@ -958,14 +973,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
       <div class="panel"><div class="panel-head"><h2>تحديث الحالة</h2></div><div class="panel-body">
         <form method="post" action="#" data-form="status" class="filters-bar">
-      <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+      <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
       <select name="status" aria-label="حالة الطلب">
         <option value="new" >جديد</option><option value="confirmed" >تم التأكيد</option><option value="preparing" >جاري التجهيز</option><option value="shipped" >في الطريق</option><option value="delivered" selected>تم التسليم</option><option value="canceled" >ملغي</option>
       </select>
       <button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> تحديث الحالة</button>
     </form>
         <div style="margin-top:12px"><form method="post" action="#" data-form="payment" class="filters-bar">
-      <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+      <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
       <select name="payment_status" aria-label="حالة الدفع">
         <option value="unpaid" >غير مدفوع</option><option value="paid" selected>مدفوع</option><option value="refunded" >مرتجع</option>
       </select>
@@ -1003,7 +1018,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">195.00 ج.م<br><small class="muted"><s>395.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="76" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1020,7 +1035,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">185.00 ج.م<br><small class="muted"><s>325.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="75" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1037,7 +1052,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">550.00 ج.م<br><small class="muted"><s>1100.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="74" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1054,7 +1069,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">170.00 ج.م<br><small class="muted"><s>310.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="73" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1071,7 +1086,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">400.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="72" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1088,7 +1103,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">100.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="71" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1105,7 +1120,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">95.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="70" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1122,7 +1137,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">236.25 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="69" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1139,7 +1154,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">595.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="68" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1156,7 +1171,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">290.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="67" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1173,7 +1188,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">424.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="66" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1190,7 +1205,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">220.00 ج.م<br><small class="muted"><s>440.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="65" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1207,7 +1222,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">405.00 ج.م<br><small class="muted"><s>690.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="64" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1224,7 +1239,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="63" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1241,7 +1256,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">278.40 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="62" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1258,7 +1273,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">120.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="61" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1275,7 +1290,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">785.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="60" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1292,7 +1307,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">650.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="59" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1309,7 +1324,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">656.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="58" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1326,7 +1341,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">877.40 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="57" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1343,7 +1358,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">508.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="56" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1360,7 +1375,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">210.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="55" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1377,7 +1392,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">99.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="54" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1394,7 +1409,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">391.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="53" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1411,7 +1426,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">433.32 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="52" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1428,7 +1443,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">469.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="51" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1445,7 +1460,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">395.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="50" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1462,7 +1477,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">360.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="49" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1479,7 +1494,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">730.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="48" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1496,7 +1511,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">730.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="47" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1513,7 +1528,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">319.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="46" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1530,7 +1545,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">520.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="45" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1547,7 +1562,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">99.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="44" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1564,7 +1579,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">30.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="43" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1581,7 +1596,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">769.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="42" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1598,7 +1613,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">299.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="41" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1615,7 +1630,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">65.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="40" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1632,7 +1647,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">90.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="39" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1649,7 +1664,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">85.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="38" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1666,7 +1681,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">190.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="37" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1683,7 +1698,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1490.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="36" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1700,7 +1715,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">225.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="35" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1717,7 +1732,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="34" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1734,7 +1749,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="33" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1751,7 +1766,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">420.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="32" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1768,7 +1783,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="31" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1785,7 +1800,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1590.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="30" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1802,7 +1817,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">750.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="29" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1819,7 +1834,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="28" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1836,7 +1851,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1000.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="27" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1853,7 +1868,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">145.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="26" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1870,7 +1885,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">80.00 ج.م<br><small class="muted"><s>119.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="25" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1887,7 +1902,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">140.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="24" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1904,7 +1919,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">75.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="23" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1921,7 +1936,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">108.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="22" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1938,7 +1953,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">170.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="21" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1955,7 +1970,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">105.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="20" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1972,7 +1987,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">100.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="19" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1989,7 +2004,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">245.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="18" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2006,7 +2021,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">135.20 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="17" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2032,7 +2047,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   
 
   <form method="post" action="#" data-form="product-new" enctype="multipart/form-data" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-body">
       
       <div class="form-grid">
@@ -2110,7 +2125,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">195.00 ج.م<br><small class="muted"><s>395.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="76" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2127,7 +2142,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">185.00 ج.م<br><small class="muted"><s>325.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="75" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2144,7 +2159,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">550.00 ج.م<br><small class="muted"><s>1100.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="74" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2161,7 +2176,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">170.00 ج.م<br><small class="muted"><s>310.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="73" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2178,7 +2193,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">400.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="72" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2195,7 +2210,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">100.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="71" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2212,7 +2227,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">95.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="70" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2229,7 +2244,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">236.25 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="69" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2246,7 +2261,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">595.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="68" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2263,7 +2278,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">290.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="67" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2280,7 +2295,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">424.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="66" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2297,7 +2312,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">220.00 ج.م<br><small class="muted"><s>440.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="65" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2314,7 +2329,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">405.00 ج.م<br><small class="muted"><s>690.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="64" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2331,7 +2346,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="63" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2348,7 +2363,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">278.40 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="62" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2365,7 +2380,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">120.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="61" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2382,7 +2397,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">785.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="60" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2399,7 +2414,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">650.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="59" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2416,7 +2431,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">656.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="58" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2433,7 +2448,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">877.40 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="57" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2450,7 +2465,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">508.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="56" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2467,7 +2482,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">210.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="55" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2484,7 +2499,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">99.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="54" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2501,7 +2516,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">391.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="53" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2518,7 +2533,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">433.32 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="52" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2535,7 +2550,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">469.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="51" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2552,7 +2567,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">395.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="50" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2569,7 +2584,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">360.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="49" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2586,7 +2601,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">730.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="48" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2603,7 +2618,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">730.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="47" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2620,7 +2635,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">319.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="46" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2637,7 +2652,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">520.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="45" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2654,7 +2669,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">99.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="44" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2671,7 +2686,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">30.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="43" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2688,7 +2703,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">769.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="42" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2705,7 +2720,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">299.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="41" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2722,7 +2737,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">65.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="40" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2739,7 +2754,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">90.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="39" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2756,7 +2771,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">85.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="38" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2773,7 +2788,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">190.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="37" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2790,7 +2805,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1490.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="36" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2807,7 +2822,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">225.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="35" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2824,7 +2839,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="34" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2841,7 +2856,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="33" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2858,7 +2873,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">420.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="32" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2875,7 +2890,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="31" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2892,7 +2907,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1590.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="30" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2909,7 +2924,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">750.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="29" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2926,7 +2941,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="28" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2943,7 +2958,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1000.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="27" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2960,7 +2975,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">145.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="26" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2977,7 +2992,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">80.00 ج.م<br><small class="muted"><s>119.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="25" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -2994,7 +3009,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">140.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="24" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3011,7 +3026,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">75.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="23" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3028,7 +3043,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">108.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="22" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3045,7 +3060,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">170.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="21" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3062,7 +3077,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">105.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="20" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3079,7 +3094,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">100.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="19" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3096,7 +3111,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">245.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="18" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3113,7 +3128,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">135.20 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="17" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3135,7 +3150,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>إضافة قسم</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="category" class="form-grid">
-      <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+      <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
       <div class="field"><label for="c-name">اسم القسم</label><input id="c-name" name="name" required maxlength="60"></div>
       <div class="field"><label for="c-slug">المعرّف في الرابط (إنجليزي)</label><input id="c-slug" name="slug" required pattern="[a-z0-9-]+" placeholder="vitamins" maxlength="40"></div>
       <div class="field full"><label for="c-desc">وصف قصير</label><input id="c-desc" name="description" maxlength="120" placeholder="مكملات تدعم يومك"></div>
@@ -3147,13 +3162,13 @@ html.js [data-reveal].in{opacity:1;transform:none}
   </div></div>
 
   <div class="panel"><div class="panel-head"><h2>كل الأقسام</h2></div><div class="table-wrap">
-    <table class="data">
+    <table class="data data-cats">
       <thead><tr><th>القسم</th><th>الرابط</th><th>منتجات</th><th>الترتيب</th><th>الحالة</th><th></th></tr></thead>
       <tbody>
       <tr data-id="37">
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3167,21 +3182,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/personal-care</td>
-        <td class="num">12</td>
-        <td class="num">1</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/personal-care</td>
+        <td class="num" data-label="منتجات">12</td>
+        <td class="num" data-label="الترتيب">1</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3195,21 +3210,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/vitamins</td>
-        <td class="num">11</td>
-        <td class="num">2</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/vitamins</td>
+        <td class="num" data-label="منتجات">11</td>
+        <td class="num" data-label="الترتيب">2</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3223,21 +3238,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/first-aid</td>
-        <td class="num">8</td>
-        <td class="num">3</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/first-aid</td>
+        <td class="num" data-label="منتجات">8</td>
+        <td class="num" data-label="الترتيب">3</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3251,21 +3266,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/mother-baby</td>
-        <td class="num">10</td>
-        <td class="num">4</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/mother-baby</td>
+        <td class="num" data-label="منتجات">10</td>
+        <td class="num" data-label="الترتيب">4</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3279,21 +3294,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/skin-hair</td>
-        <td class="num">12</td>
-        <td class="num">5</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/skin-hair</td>
+        <td class="num" data-label="منتجات">12</td>
+        <td class="num" data-label="الترتيب">5</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3307,21 +3322,21 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/offers</td>
-        <td class="num">0</td>
-        <td class="num">6</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/offers</td>
+        <td class="num" data-label="منتجات">0</td>
+        <td class="num" data-label="الترتيب">6</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" ><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" enctype="multipart/form-data" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             
             <label class="file-btn" style="font-size:12px;padding:5px 9px"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> صورة<input type="file" name="image" accept="image/jpeg,image/png,image/webp" hidden></label>
             
@@ -3335,14 +3350,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
         </td>
-        <td class="num">/cosmetics</td>
-        <td class="num">7</td>
-        <td class="num">7</td>
-        <td><span class="status confirmed">ظاهر</span></td>
+        <td class="num" data-label="الرابط">/cosmetics</td>
+        <td class="num" data-label="منتجات">7</td>
+        <td class="num" data-label="الترتيب">7</td>
+        <td data-label="الحالة"><span class="status confirmed">ظاهر</span></td>
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
@@ -3355,7 +3370,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     
   <div class="admin-head"><div><h1>الفروع</h1><p>3 فروع</p></div></div>
   <form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-head"><h2>فرع 6 أكتوبر</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -3372,7 +3387,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <div class="form-actions"><button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> حفظ الفرع</button></div>
     </div>
   </form><form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-head"><h2>فرع المسلة</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -3389,7 +3404,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <div class="form-actions"><button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> حفظ الفرع</button></div>
     </div>
   </form><form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-head"><h2>فرع دلة</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -3460,7 +3475,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <div><h1>الإعدادات</h1><p>أرقام التواصل والدفع ورسوم التوصيل</p></div>
   </div>
   <form method="post" action="/admin/settings/home" enctype="multipart/form-data" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-head"><h2>الصفحة الرئيسية</h2></div>
     <div class="panel-body">
       <p class="help">أي خانة تسيبها فاضية، الصفحة الرئيسية بتستخدم النص الأصلي. التغيير يظهر فورًا بعد الحفظ.</p>
@@ -3555,7 +3570,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   </form>
 
   <form method="post" action="#" data-form="settings" class="panel">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-body">
       <div class="form-grid">
         <div class="field"><label>أرقام الفروع</label>
@@ -3579,7 +3594,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>بيانات الدخول</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="username">
-      <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+      <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
       <div class="field"><label for="username">اسم المستخدم</label>
         <input id="username" name="username" value="Ahmed Ramadan" required maxlength="32"
           autocomplete="username" autocapitalize="none" spellcheck="false">
@@ -3595,7 +3610,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>تغيير كلمة السر</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="password">
-      <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+      <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
       <div class="form-grid">
         <div class="field"><label for="current_password">كلمة السر الحالية</label>
           <input id="current_password" name="current_password" type="password" required autocomplete="current-password"></div>
@@ -3630,7 +3645,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" selected>قيد المراجعة</option>
               <option value="reviewed" >تمت المراجعة</option>
@@ -3653,7 +3668,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" selected>قيد المراجعة</option>
               <option value="reviewed" >تمت المراجعة</option>
@@ -3676,7 +3691,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" >قيد المراجعة</option>
               <option value="reviewed" selected>تمت المراجعة</option>
@@ -3712,7 +3727,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">190.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="37" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3725,7 +3740,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1490.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="36" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3738,7 +3753,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">225.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="35" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3751,7 +3766,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="34" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3764,7 +3779,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="33" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3777,7 +3792,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">420.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="32" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3790,7 +3805,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">350.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="31" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3803,7 +3818,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1590.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="30" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3816,7 +3831,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">750.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="29" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3829,7 +3844,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1250.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="28" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3842,7 +3857,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">1000.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="27" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+            <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
             <input type="number" name="stock" value="24" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -3856,7 +3871,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   </div></div>
 
   <form method="post" action="#" data-form="product-cat-new" enctype="multipart/form-data" class="panel" id="add-product">
-    <input type="hidden" name="_csrf" value="d4992c93704eedc89d827ed21e45151560d3e5b16e8f732d">
+    <input type="hidden" name="_csrf" value="bff4a726fda00df9bff0eb632e814093cd180a9591f312ef">
     <div class="panel-head"><h2>إضافة منتج في «الفيتامينات»</h2></div>
     <div class="panel-body">
       
