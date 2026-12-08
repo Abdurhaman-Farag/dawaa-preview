@@ -551,6 +551,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
 /* المحافظ الإلكترونية + مراجعة الروشتة + روابط الفوتر */
 .wallet-box{margin-top:14px;padding:12px 14px;border:1px dashed #bcd4ea;border-radius:12px;background:var(--tint-50)}
 .wallet-note{margin:0 0 10px;font-size:13px;color:#33506e;line-height:1.85}
+.wallet-pick-label{margin:0 0 7px;font-size:13px;color:var(--muted)}
+.ip-picks{display:grid;gap:8px;margin:0 0 12px}
+.ip-pick{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;cursor:pointer;background:var(--white);transition:.18s}
+.ip-pick:hover{border-color:var(--brand-400)}
+.ip-pick input{margin:0;accent-color:var(--brand-700)}
+.ip-pick b{flex:1;font-size:14px;color:var(--ink)}
+.ip-pick span{font-size:14.5px;font-weight:700;color:var(--brand-700);letter-spacing:.4px}
+.ip-pick.is-on{border-color:var(--brand-700);background:var(--tint-100);box-shadow:0 0 0 3px rgba(19,86,159,.10)}
 .rx-row{padding:12px 0;border-bottom:1px dashed var(--line)}
 .rx-row:last-child{border-bottom:0}
 .rx-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:13px}
@@ -687,7 +695,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       
       <span class="who"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg> Ahmed Ramadan</span>
       <form method="post" action="#" data-form="logout" class="inline">
-        <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+        <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
         <button class="btn btn-ghost btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M15 8l4 4-4 4M9 12h10"/></svg> خروج</button>
       </form>
     </div>
@@ -705,7 +713,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <p class="muted" style="font-size:13.5px;margin-top:6px">لصاحب الصيدلية فقط.</p>
       
       <form method="post" action="#" data-form="login" style="margin-top:16px">
-        <input type="hidden" name="_csrf" value="497622e1b72a1982430b9cae05716889850a4b0a42496dce">
+        <input type="hidden" name="_csrf" value="462fb76c32e47d63a0b69f18a4e2983a3bd6377baf46e5ad">
         <div class="field"><label for="identifier">اسم المستخدم</label>
           <input id="identifier" name="identifier" type="text" value=""
             autocapitalize="none" spellcheck="false"></div>
@@ -931,8 +939,10 @@ html.js [data-reveal].in{opacity:1;transform:none}
           <div><span>الطريقة</span><span>توصيل</span></div>
           <div><span>الفرع</span><span>فرع 6 أكتوبر</span></div>
           <div><span>العنوان</span><span>شارع الجامعة، الجيزة</span></div>
-          <div><span>طريقة الدفع</span><span>فودافون كاش · مدفوع</span></div>
-          
+          <div><span>طريقة الدفع</span><span>إنستاباي · مدفوع</span></div>
+          <div><span>رقم عملية التحويل</span><span dir="ltr">884412</span></div>
+          <div><span>التحويل على</span><span dir="ltr">01080505082</span></div>
+          <div><span>فرع التحويل</span><span>فرع 6 أكتوبر</span></div>
         </div>
         <div style="display:flex;gap:8px;margin-top:12px">
           <a class="btn btn-ghost btn-sm" href="tel:+201098765432"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg> اتصال</a>
@@ -941,14 +951,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
       <div class="panel"><div class="panel-head"><h2>تحديث الحالة</h2></div><div class="panel-body">
         <form method="post" action="#" data-form="status" class="filters-bar">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <select name="status" aria-label="حالة الطلب">
         <option value="new" >جديد</option><option value="confirmed" >تم التأكيد</option><option value="preparing" >جاري التجهيز</option><option value="shipped" >في الطريق</option><option value="delivered" selected>تم التسليم</option><option value="canceled" >ملغي</option>
       </select>
       <button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> تحديث الحالة</button>
     </form>
         <div style="margin-top:12px"><form method="post" action="#" data-form="payment" class="filters-bar">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <select name="payment_status" aria-label="حالة الدفع">
         <option value="unpaid" >غير مدفوع</option><option value="paid" selected>مدفوع</option><option value="refunded" >مرتجع</option>
       </select>
@@ -986,7 +996,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">70.00 ج.م<br><small class="muted"><s>93.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="16" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="26" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1003,7 +1013,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">290.00 ج.م</td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="15" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="11" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1020,7 +1030,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">135.00 ج.م<br><small class="muted"><s>169.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="14" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="22" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1037,7 +1047,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">320.00 ج.م<br><small class="muted"><s>364.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="13" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="14" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1054,7 +1064,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">195.00 ج.م<br><small class="muted"><s>217.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="12" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="19" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1071,7 +1081,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">60.00 ج.م<br><small class="muted"><s>80.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="11" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="35" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1088,7 +1098,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">220.00 ج.م<br><small class="muted"><s>259.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="10" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="0" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1105,7 +1115,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">35.00 ج.م<br><small class="muted"><s>50.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="9" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="60" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1122,7 +1132,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">160.00 ج.م<br><small class="muted"><s>182.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="8" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="7" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1139,7 +1149,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">120.00 ج.م<br><small class="muted"><s>146.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="7" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="12" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1156,7 +1166,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">275.00 ج.م<br><small class="muted"><s>353.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="6" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="9" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1173,7 +1183,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">95.00 ج.م<br><small class="muted"><s>106.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="5" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="30" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1190,7 +1200,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">240.00 ج.م<br><small class="muted"><s>300.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="4" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="14" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1207,7 +1217,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">45.00 ج.م<br><small class="muted"><s>60.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="3" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="40" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1224,7 +1234,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">110.00 ج.م<br><small class="muted"><s>129.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="2" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="18" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1241,7 +1251,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">185.00 ج.م<br><small class="muted"><s>231.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="1" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="22" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1267,7 +1277,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   
 
   <form method="post" action="#" data-form="product-new" enctype="multipart/form-data" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-body">
       
       <div class="form-grid">
@@ -1328,7 +1338,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   
 
   <form method="post" action="#" data-form="product-edit" data-id="1" enctype="multipart/form-data" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-body">
       
       <div class="form-grid">
@@ -1381,7 +1391,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <h3>حذف المنتج</h3>
     <p class="help">الحذف نهائي. الطلبات القديمة هتفضل محتفظة باسم وسعر المنتج وقت الطلب.</p>
     <form method="post" action="#" data-form="delete" onsubmit="return confirm('متأكد من حذف المنتج؟')">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <button class="btn btn-danger btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg> حذف نهائي</button>
     </form>
   </div>
@@ -1392,7 +1402,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>إضافة قسم</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="category" class="form-grid">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <div class="field"><label for="c-name">اسم القسم</label><input id="c-name" name="name" required maxlength="60"></div>
       <div class="field"><label for="c-slug">المعرّف في الرابط (إنجليزي)</label><input id="c-slug" name="slug" required pattern="[a-z0-9-]+" placeholder="vitamins" maxlength="40"></div>
       <div class="field full"><label for="c-desc">وصف قصير</label><input id="c-desc" name="description" maxlength="120" placeholder="مكملات تدعم يومك"></div>
@@ -1410,7 +1420,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <tr data-id="7">
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="العناية الشخصية" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="روتين يومي للجسم والبشرة" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="1" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1428,14 +1438,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="الفيتامينات" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="مكملات تدعم يومك" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="2" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1453,14 +1463,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="الإسعافات الأولية" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="مستلزمات أساسية للبيت" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="3" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1478,14 +1488,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="الأم والطفل" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="احتياجات المامي والبيبي" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="4" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1503,14 +1513,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="البشرة والشعر" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="غسول، كريمات، وشامبو" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="5" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1528,14 +1538,14 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" disabled title="فيه منتجات في القسم"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
       </tr><tr>
         <td>
           <form method="post" action="#" data-form="category" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input name="name" value="العروض" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:150px">
             <input name="description" value="أقوى العروض المتاحة" style="border:1px solid var(--line);border-radius:9px;padding:6px 9px;width:190px">
             <input name="sort_order" type="number" value="6" style="border:1px solid var(--line);border-radius:9px;padding:6px 8px;width:64px">
@@ -1553,7 +1563,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="cell-actions">
           <a class="btn btn-ghost btn-sm" href="#/cat"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.2 13.2 20.6a2 2 0 0 1-2.8 0L3.4 13.6a2 2 0 0 1-.6-1.4V4.6A1.6 1.6 0 0 1 4.4 3h7.6c.5 0 1 .2 1.4.6l7.2 7.2a1.7 1.7 0 0 1 0 2.4Z"/><circle cx="7.9" cy="7.9" r="1.5"/></svg> منتجات القسم</a>
           <form method="post" action="#" data-form="category" onsubmit="return confirm('حذف القسم؟')">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <button class="btn btn-danger btn-sm" type="submit" ><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg></button>
           </form>
         </td>
@@ -1566,7 +1576,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
     
   <div class="admin-head"><div><h1>الفروع</h1><p>3 فروع</p></div></div>
   <form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-head"><h2>فرع 6 أكتوبر</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -1574,6 +1584,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <div class="field"><label>اسم الفرع</label><input name="name" value="فرع 6 أكتوبر" required maxlength="60"></div>
         <div class="field"><label>التليفون</label><input name="phone" value="01080505082" required pattern="01[0-9]{9}" inputmode="tel"></div>
         <div class="field"><label>رقم واتساب الفرع</label><input name="whatsapp" value="01080505082" required pattern="01[0-9]{9}" inputmode="tel"><small>الرقم الظاهر في زر واتساب عندما يختار العميل هذا الفرع.</small></div>
+        <div class="field"><label>عنوان إنستاباي للفرع</label><input name="instapay" value="" maxlength="60" dir="ltr" placeholder="name@instapay أو 010xxxxxxxx"><small>لو سيبته فاضي، بنستخدم رقم موبايل الفرع (01080505082) كرقم إنستاباي. الأرقام كلها بتظهر للعميل في إتمام الطلب.</small></div>
         <div class="field full"><label>العنوان</label><input name="address" value="الحي السابع، عمارة 384، شارع الحجاز — أمام سنتر الأردنية وماركت خير زاد" required maxlength="200"></div>
         <div class="field"><label>الترتيب</label><input name="sort_order" type="number" value="1" min="0"></div>
         <div class="field"><label>الحالة</label>
@@ -1582,7 +1593,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <div class="form-actions"><button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> حفظ الفرع</button></div>
     </div>
   </form><form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-head"><h2>فرع المسلة</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -1590,6 +1601,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <div class="field"><label>اسم الفرع</label><input name="name" value="فرع المسلة" required maxlength="60"></div>
         <div class="field"><label>التليفون</label><input name="phone" value="01080505081" required pattern="01[0-9]{9}" inputmode="tel"></div>
         <div class="field"><label>رقم واتساب الفرع</label><input name="whatsapp" value="01080505081" required pattern="01[0-9]{9}" inputmode="tel"><small>الرقم الظاهر في زر واتساب عندما يختار العميل هذا الفرع.</small></div>
+        <div class="field"><label>عنوان إنستاباي للفرع</label><input name="instapay" value="" maxlength="60" dir="ltr" placeholder="name@instapay أو 010xxxxxxxx"><small>لو سيبته فاضي، بنستخدم رقم موبايل الفرع (01080505081) كرقم إنستاباي. الأرقام كلها بتظهر للعميل في إتمام الطلب.</small></div>
         <div class="field full"><label>العنوان</label><input name="address" value="طريق مصر الفيوم — أمام محطة الغاز" required maxlength="200"></div>
         <div class="field"><label>الترتيب</label><input name="sort_order" type="number" value="2" min="0"></div>
         <div class="field"><label>الحالة</label>
@@ -1598,7 +1610,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
       <div class="form-actions"><button class="btn btn-primary btn-sm" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg> حفظ الفرع</button></div>
     </div>
   </form><form method="post" action="#" data-form="branch" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-head"><h2>فرع دلة</h2>
       <span class="status confirmed">شغال</span></div>
     <div class="panel-body">
@@ -1606,6 +1618,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <div class="field"><label>اسم الفرع</label><input name="name" value="فرع دلة" required maxlength="60"></div>
         <div class="field"><label>التليفون</label><input name="phone" value="01060505099" required pattern="01[0-9]{9}" inputmode="tel"></div>
         <div class="field"><label>رقم واتساب الفرع</label><input name="whatsapp" value="01060505099" required pattern="01[0-9]{9}" inputmode="tel"><small>الرقم الظاهر في زر واتساب عندما يختار العميل هذا الفرع.</small></div>
+        <div class="field"><label>عنوان إنستاباي للفرع</label><input name="instapay" value="" maxlength="60" dir="ltr" placeholder="name@instapay أو 010xxxxxxxx"><small>لو سيبته فاضي، بنستخدم رقم موبايل الفرع (01060505099) كرقم إنستاباي. الأرقام كلها بتظهر للعميل في إتمام الطلب.</small></div>
         <div class="field full"><label>العنوان</label><input name="address" value="بجوار مستشفى الحياة، طريق مصر" required maxlength="200"></div>
         <div class="field"><label>الترتيب</label><input name="sort_order" type="number" value="3" min="0"></div>
         <div class="field"><label>الحالة</label>
@@ -1668,15 +1681,15 @@ html.js [data-reveal].in{opacity:1;transform:none}
     <div><h1>الإعدادات</h1><p>أرقام التواصل والدفع ورسوم التوصيل</p></div>
   </div>
   <form method="post" action="#" data-form="settings" class="panel">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-body">
       <div class="form-grid">
         <div class="field"><label>أرقام الفروع</label>
           <p class="muted" style="margin:0">كل فرع له تليفونه ورقم واتسابه، وتُعدَّل من صفحة <a href="#/branches">الفروع</a>. لا يوجد رقم واتساب موحّد للمتجر.</p></div>
         <div class="field"><label for="vodafone_cash_number">رقم فودافون كاش</label>
           <input id="vodafone_cash_number" name="vodafone_cash_number" value="01080505082" inputmode="tel"></div>
-        <div class="field"><label for="instapay_handle">عنوان إنستاباي</label>
-          <input id="instapay_handle" name="instapay_handle" value="dawaa@instapay"></div>
+        <div class="field"><label>عنوان إنستاباي</label>
+          <div class="muted" style="font-size:13px;padding-top:6px">بقى لكل فرع لوحده — يُعدَّل من صفحة <a href="#/branches">الفروع</a>. الفرع اللي من غير عنوان إنستاباي، الخيار مش بيظهر لعملائه.</div></div>
         <div class="field"><label for="delivery_fee">رسوم التوصيل (ج.م)</label>
           <input id="delivery_fee" name="delivery_fee" value="25.00" inputmode="decimal"></div>
         <div class="field"><label for="return_days">مدة الاسترجاع (بالأيام)</label>
@@ -1692,7 +1705,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>بيانات الدخول</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="username">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <div class="field"><label for="username">اسم المستخدم</label>
         <input id="username" name="username" value="Ahmed Ramadan" required maxlength="32"
           autocomplete="username" autocapitalize="none" spellcheck="false">
@@ -1708,7 +1721,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
 
   <div class="panel"><div class="panel-head"><h2>تغيير كلمة السر</h2></div><div class="panel-body">
     <form method="post" action="#" data-form="password">
-      <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+      <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
       <div class="form-grid">
         <div class="field"><label for="current_password">كلمة السر الحالية</label>
           <input id="current_password" name="current_password" type="password" required autocomplete="current-password"></div>
@@ -1743,7 +1756,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" selected>قيد المراجعة</option>
               <option value="reviewed" >تمت المراجعة</option>
@@ -1766,7 +1779,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" selected>قيد المراجعة</option>
               <option value="reviewed" >تمت المراجعة</option>
@@ -1789,7 +1802,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         </td>
         <td>
           <form method="post" action="#" data-form="rx-request-review" class="rx-review">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <select name="review_status" aria-label="حالة الروشتة">
               <option value="pending" >قيد المراجعة</option>
               <option value="reviewed" selected>تمت المراجعة</option>
@@ -1825,7 +1838,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">120.00 ج.م<br><small class="muted"><s>146.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="7" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="12" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1838,7 +1851,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">275.00 ج.م<br><small class="muted"><s>353.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="6" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="9" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1851,7 +1864,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">95.00 ج.م<br><small class="muted"><s>106.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="5" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="30" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1864,7 +1877,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
         <td class="num">240.00 ج.م<br><small class="muted"><s>300.00 ج.م</s></small></td>
         <td>
           <form method="post" action="#" data-form="stock" data-id="4" class="filters-bar" style="gap:6px">
-            <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+            <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
             <input type="number" name="stock" value="14" min="0" style="width:74px;border:1px solid var(--line);border-radius:9px;padding:6px 8px">
             <button class="btn btn-ghost btn-sm" type="submit">حفظ</button>
           </form>
@@ -1878,7 +1891,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   </div></div>
 
   <form method="post" action="#" data-form="product-cat-new" enctype="multipart/form-data" class="panel" id="add-product">
-    <input type="hidden" name="_csrf" value="981c6812627aaee4da8ef1d72a4bb5cfded72c6c6a99713e">
+    <input type="hidden" name="_csrf" value="23363e43a6739174477f15ffe31db8d4bfb954f9b1650668">
     <div class="panel-head"><h2>إضافة منتج في «الفيتامينات»</h2></div>
     <div class="panel-body">
       
