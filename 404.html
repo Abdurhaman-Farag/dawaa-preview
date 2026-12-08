@@ -26,9 +26,20 @@
     '/cart': '#cart'
   };
   var path = (location.pathname || '/').replace(/\/+$/, '') || '/';
-  var base = path.slice(0, path.lastIndexOf('/') + 1) || '/';
-  var key = path.replace(/^\/[^\/]+/, '') || path; /* strip a repo subpath like /dawaa-preview */
-  var target = base + (ROUTES[path] || ROUTES[key] || '#/');
+  // على GitHub Pages المسار بيبقى /<repo>/nasiha — فبندور على أول جزء من الآخر يطابق ROUTES
+  var segs = path.split('/').filter(Boolean);
+  var route = '';
+  var base = '/';
+  for (var i = 0; i < segs.length; i++) {
+    var cand = '/' + segs.slice(i).join('/');
+    if (ROUTES[cand]) {
+      route = ROUTES[cand];
+      base = '/' + segs.slice(0, i).join('/');
+      if (base !== '/') base += '/';
+      break;
+    }
+  }
+  var target = route ? base + route : base + '#/';
   var tried = 0;
   try { tried = Number(sessionStorage.getItem('dawaaDeepLink') || 0); } catch (e) {}
   if (tried < 2) {
